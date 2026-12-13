@@ -6,7 +6,9 @@ author: "Vivien Yor"
 version: "2.0 (Master Edition — English)"
 ---
 
-# MASTER EXECUTIVE SUMMARY: GLOBAL ECONOMIC ARCHITECTURE, GEOPOLITICAL FLASHPOINTS, AND STRATEGIC FORECASTS FOR 2026–2027
+**Vivien Yor**
+
+**ORCID: 0009-0009-7030-8151**
 
 ## Table of Contents
 1. [Conceptual Synthesis: The Era of Geoeconomic Mercantilism and Systemic Bifurcation](#1-conceptual-synthesis-the-era-of-geoeconomic-mercantilism-and-systemic-bifurcation)
