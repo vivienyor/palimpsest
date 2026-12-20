@@ -123,8 +123,6 @@ plugins:
     enabled: true
   - source: "@quartz-community/favicon"
     enabled: true
-  - source: "@quartz-community/static"
-    enabled: true
   - source: "@quartz-community/og-image"
     enabled: true
   - source: "@quartz-community/cname"
