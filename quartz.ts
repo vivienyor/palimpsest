@@ -9,8 +9,11 @@ if (loadedLayout?.head) {
     const res = originalHead(props)
     if (res && Array.isArray(res.children)) {
       res.children.push({
-        type: "script",
-        props: { src: "/palimpsest/static/stream.js", defer: true },
+        type: "meta",
+        props: {
+          name: "google-site-verification",
+          content: "T9Bp74PZgMHcBVr6JeJT_fFRSCcGufefPclNSXk9yjc",
+        },
         children: [],
       })
     }
@@ -20,4 +23,3 @@ if (loadedLayout?.head) {
 
 export default config
 export const layout = loadedLayout
-
