@@ -1,4 +1,4 @@
-document.addEventListener("nav", async () => {
+async function initStream() {
   const container = document.getElementById("vsci-stream-container");
   if (!container) return;
 
@@ -23,21 +23,13 @@ document.addEventListener("nav", async () => {
     const fileName = slug.split("/").pop();
     const match = fileName.match(/^(en|ru|fr|es)_(\d{2})-(\d{2})-(\d{4})_/i);
     if (match) {
-      const lang = match[1].toLowerCase();
-      const day = match[2];
-      const month = match[3];
-      const year = match[4];
       return {
-        lang,
-        dateStr: `${day}-${month}-${year}`,
-        dateObj: new Date(`${year}-${month}-${day}T00:00:00`),
+        lang: match[1].toLowerCase(),
+        dateStr: `${match[2]}-${match[3]}-${match[4]}`,
+        dateObj: new Date(`${match[4]}-${match[3]}-${match[2]}T00:00:00`),
       };
     }
-    return {
-      lang: "en",
-      dateStr: "",
-      dateObj: new Date(0),
-    };
+    return { lang: "en", dateStr: "", dateObj: new Date(0) };
   }
 
   try {
@@ -112,4 +104,7 @@ document.addEventListener("nav", async () => {
   } catch (e) {
     listEl.innerHTML = "<li>Stream initialized. Add articles to folders to populate.</li>";
   }
-});
+}
+
+initStream();
+document.addEventListener("nav", initStream);
