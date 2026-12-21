@@ -4,8 +4,6 @@ date: "21-12-2026"
 language: "en"
 ---
 
-# The geopolitical architecture of 2026: Transactional realism, Technological Westphalia, and the phenomenology of cyber-baroque
-
 by Vivien Yor
 
 ORCID: 0009-0009-7030-8151

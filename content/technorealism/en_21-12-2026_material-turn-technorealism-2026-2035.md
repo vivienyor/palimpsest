@@ -5,25 +5,14 @@ date: "2026-12-21"
 lang: "en"
 section: "technorealism"
 license: "CC BY 4.0"
-tags:
-  - technorealism
-  - materials_science
-  - nuclear_fusion
-  - embodied_ai
-  - dark_factories
-  - algorithmic_security
 ---
 
-
----
-
-# The Material Turn of Technorealism (2026–2035): Generative Matter, Embodied Autonomy, and Machine-Speed Infrastructure Resilience
 
 by Vivien Yor
 
 ORCID: 0009-0009-7030-8151
 
----
+
 
 ## Abstract
 

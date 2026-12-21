@@ -5,25 +5,14 @@ date: "2026-12-21"
 lang: "en"
 section: "technorealism"
 license: "CC BY 4.0"
-tags:
-  - technorealism
-  - programmable_biology
-  - neurotechnology
-  - brain_computer_interfaces
-  - neurorights
-  - quantum_cryptography
 ---
 
-
----
-
-# The Biological and Cognitive Frontier (2026–2035): Programmable Matter, Neural Interfaces, and the Post-Silicon Convergence
 
 by Vivien Yor
 
 ORCID: 0009-0009-7030-8151
 
----
+
 
 ## Abstract
 

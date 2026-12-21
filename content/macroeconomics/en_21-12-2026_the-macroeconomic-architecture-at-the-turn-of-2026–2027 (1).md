@@ -5,7 +5,6 @@ language: "en"
 keywords: ["macroeconomic instability", "stagflation risks", "fiscal dominance", "geoeconomic fragmentation", "asymmetric export controls", "rare earth elements", "semiconductor industry", "artificial intelligence"]
 ---
 
-# The Macroeconomic Architecture at the Turn of 2026–2027: Capital Dualism, Energy Rent, and the Moment of Truth for Artificial Intelligence
 
 by Vivien Yor
 
