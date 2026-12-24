@@ -126,16 +126,19 @@ Avec un volume cumulé de commandes effectives limité à 25 millions d'euros en
 ## 5A. Modélisation récursive et matrice scénaristique de la soutenabilité budgétaire (2027–2029)
 
 Pour évaluer conjointement l'impact de la trajectoire énergétique et de la configuration institutionnelle issue de l'élection présidentielle d'avril–mai 2027, la dynamique du ratio de dette publique brute ajustée rapportée au PIB nominal est décrite par l'identité comptable récursive :
-\(d_{t}=\frac{1+r_{t}}{1+g_{t}}\,d_{t-1}-pb_{t}\)
-dans laquelle \(d_{t}\) représente l'encours de dette brute ajustée en fin d'année t (% du PIB), \(r_{t}\) le taux d'intérêt nominal apparent (tel que la charge d'intérêts vérifie \(ip_t \approx r_t d_{t-1}\)), \(g_{t}\) le taux de croissance du PIB nominal (somme de la croissance en volume et du déflateur du PIB) et \(pb_{t}\) le solde budgétaire primaire hors intérêts (% du PIB). Le solde public global s'en déduit par \(ob_t = pb_t - ip_t\).
+
+$$d_{t} = \frac{1 + r_{t}}{1 + g_{t}}\, d_{t-1} - pb_{t}$$
+
+dans laquelle $d_{t}$ représente l'encours de dette brute ajustée en fin d'année $t$ (% du PIB), $r_{t}$ le taux d'intérêt nominal apparent (tel que la charge d'intérêts vérifie $ip_{t} \approx r_{t} d_{t-1}$), $g_{t}$ le taux de croissance du PIB nominal (somme de la croissance en volume et du déflateur du PIB) et $pb_{t}$ le solde budgétaire primaire hors intérêts (% du PIB). Le solde public global s'en déduit par $ob_{t} = pb_{t} - ip_{t}$.
 
 ### 5A.1. Calibration de référence et canaux de transmission macrofinanciers
 
-Le point initial à fin 2026 (d₂₀₂₆ = 117,4 % du PIB, pb₂₀₂₆ = -2,8 % du PIB, ob₂₀₂₆ = -5,5 % du PIB) est calé sur la grille de [S&P Global Ratings](https://en.wikipedia.org/wiki/S%26P_Global_Ratings) du 27 novembre 2026 et confronté aux diagnostics de Bruegel. Le choc énergétique est synthétisé par le couple Brent (dollars/baril) et TTF (€/MWh), agissant à travers trois canaux couplés :
+Le point initial à fin 2026 ($d_{2026} = 117{,}4\ \%$ du PIB, $pb_{2026} = -2{,}8\ \%$ du PIB, $ob_{2026} = -5{,}5\ \%$ du PIB) est calé sur la grille de [S&P Global Ratings](https://en.wikipedia.org/wiki/S%26P_Global_Ratings) du 27 novembre 2026 et confronté aux diagnostics de Bruegel. Le choc énergétique est synthétisé par le couple Brent (dollars/baril) et TTF (€/MWh), agissant à travers trois canaux couplés :
 
-- **Canal réel-déflateur (\(g_{t}\)).** La persistance du Brent au-dessus de 100 dollars/baril et du TTF au-delà de 50 €/MWh — cohérente avec les trois à cinq ans de remise en état de Ras Laffan et l'allongement des routes maritimes — pèse davantage sur la demande intérieure en volume qu'elle ne gonfle le déflateur du PIB, dégradant le dénominateur de l'équation d'endettement.
-- **Canal budgétaire primaire (\(pb_{t}\)).** La cherté prolongée du gazole et de l'électricité alimente la demande sociale de boucliers tarifaires et d'aides sectorielles (transports, agriculture, ménages modestes), creusant le déficit primaire dès lors que l'exécutif est dépourvu de majorité stable.
-- **Canal financier et effet boule de neige (\(r_{t}\)).** Au voisinage de 120 % du PIB d'endettement, une hausse additionnelle de 0,5 point du taux apparent \(r_{t}\) majore la charge annuelle d'intérêts d'environ 0,6 point de PIB, déclenchant une divergence auto-entretenue dès que l'écart critique \((r_t - g_t)\) devient positif.
+- **Canal réel-déflateur ($g_{t}$).** La persistance du Brent au-dessus de 100 dollars/baril et du TTF au-delà de 50 €/MWh — cohérente avec les trois à cinq ans de remise en état de Ras Laffan et l'allongement des routes maritimes — pèse davantage sur la demande intérieure en volume qu'elle ne gonfle le déflateur du PIB, dégradant le dénominateur de l'équation d'endettement.
+- **Canal budgétaire primaire ($pb_{t}$).** La cherté prolongée du gazole et de l'électricité alimente la demande sociale de boucliers tarifaires et d'aides sectorielles (transports, agriculture, ménages modestes), creusant le déficit primaire dès lors que l'exécutif est dépourvu de majorité stable.
+- **Canal financier et effet boule de neige ($r_{t}$).** Au voisinage de 120 % du PIB d'endettement, une hausse additionnelle de 0,5 point du taux apparent $r_{t}$ majore la charge annuelle d'intérêts d'environ 0,6 point de PIB, déclenchant une divergence auto-entretenue dès que l'écart critique $(r_{t} - g_{t})$ devient positif.
+
 
 ### 5A.2. Matrice des scénarios à l'horizon 2027–2029
 
