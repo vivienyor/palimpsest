@@ -7,8 +7,7 @@ orcid: "0009-0009-7030-8151"
 version: "v.3"
 date: "24-12-2026"
 language: ["fr", "en abstract"]
-
-```
+---
 
 
 Vivien Yor
