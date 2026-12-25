@@ -3,6 +3,7 @@ title: "The Macroeconomic Architecture at the Turn of 2026–2027: Capital Duali
 date: "21-12-2026"
 language: "en"
 keywords: ["macroeconomic instability", "stagflation risks", "fiscal dominance", "geoeconomic fragmentation", "asymmetric export controls", "rare earth elements", "semiconductor industry", "artificial intelligence"]
+
 ---
 
 
