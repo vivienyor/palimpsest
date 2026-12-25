@@ -1,24 +1,25 @@
 ---
-title: "Strategic Autonomy Under Fiscal Pressure: France, the European Security Architecture, and the 2026 Energy Shock"
+title: "L'autonomie stratégique sous contrainte budgétaire : la France, l'architecture européenne de sécurité et le choc énergétique de 2026"
 date: "23-12-2026"
-language: "fr"
+language: ["fr", "en abstract"]
 ---
 
-by Vivien Yor
+Vivien Yor
 
 ORCID: 0009-0009-7030-8151
 
+**Résumé.** À l'issue de l'année 2026, la politique étrangère et de défense de la République française se trouve traversée par une contradiction structurelle d'une rare acuité : l'affirmation doctrinale d'une puissance nucléaire et expéditionnaire autonome coïncide avec un rétrécissement brutal de l'assise macroéconomique et budgétaire de l'État. Croisant les textes doctrinaux primaires, les évaluations des agences de notation et des instituts européens de politique économique, ainsi que le suivi empirique des marchés de l'énergie et des programmes d'armement, cet article analyse quatre séquences interdépendantes : (1) le basculement vers la « dissuasion avancée » (_dissuasion avancée_), consacré le 2 mars 2026 à l'Île Longue ; (2) la dégradation conjoncturelle et la cristallisation budgétaire du débat présidentiel à la veille des scrutins des 18 avril et 2 mai 2027 ; (3) la propagation du conflit moyen-oriental et de l'entrave du détroit d'Ormuz aux prix européens du gaz, du gazole et du fret maritime ; et (4) la dissolution, à l'été 2026, des plateformes communes du SCAF (NGF) et du MGCS. La formalisation récursive de la dynamique de la dette sur l'horizon 2027–2029 démontre que seul un retour à l'excédent primaire associé à une normalisation énergétique permet d'infléchir le ratio d'endettement brut sous 120 % du PIB (118,0 % en 2029), tandis qu'un choc prolongé ou une paralysie institutionnelle le hisse dans une fourchette comprise entre 127,6 % et 132,5 % du PIB, exposant la programmation militaire à un effet d'éviction inédit. L'article conclut à la mutation du couple franco-allemand : au mythe des systèmes lourds co-développés succède une interopérabilité modulaire centrée sur les réseaux, la frappe dans la profondeur et la concertation stratégique.
+
+**Mots-clés :** autonomie stratégique, dissuasion avancée, Île Longue, puissance d'équilibre, détroit d'Ormuz, choc énergétique de 2026, soutenabilité budgétaire, dynamique de la dette publique, SCAF, MGCS, relation franco-allemande.
+
+---
+
+# Strategic Autonomy Under Fiscal Pressure: France, the European Security Architecture, and the 2026 Energy Shock
 
 **Abstract.** This article examines the structural tension between France's foreign-policy ambitions and its macroeconomic constraints at the end of 2026. Drawing on official doctrinal documents, assessments by rating agencies and policy institutes, and energy and defense-industrial monitoring, it shows that Paris remains continental Europe's foremost autonomous nuclear and expeditionary power while facing a sharp narrowing of fiscal space amid recession, an external energy shock, and the fragmentation of Franco-German defense programs. The study analyzes four interlocking developments: (1) the doctrinal shift toward "forward deterrence" (_dissuasion avancée_), unveiled on March 2, 2026, at Île Longue; (2) macroeconomic deterioration and political polarization ahead of the April–May 2027 presidential election; (3) the transmission of the Middle East conflict and the closure of the Strait of Hormuz into European energy prices and maritime logistics; and (4) the summer 2026 cancellation of the joint crewed FCAS fighter (NGF) and the common MGCS tank chassis. Using a recursive debt-dynamics model across four 2027–2029 scenarios combining energy-price trajectories (Brent and TTF) with post-election fiscal mandates, the paper demonstrates that only a primary surplus paired with moderating energy prices stabilizes gross public debt below 120% of GDP by 2029 (118.0%), whereas prolonged shock or stalemate pushes debt to 127.6–132.5% of GDP and intensifies crowding-out pressures on defense spending. It concludes that the Franco-German tandem is shifting from integrated heavy platforms toward selective coordination across networked, missile, and nuclear-deterrence domains.
 
 **Keywords:** France, strategic autonomy, forward deterrence, Île Longue, Strait of Hormuz, 2026 energy crisis, fiscal consolidation, public debt dynamics, FCAS, MGCS, Franco-German relations.
 
-
-# L'autonomie stratégique sous contrainte budgétaire : la France, l'architecture européenne de sécurité et le choc énergétique de 2026
-
-**Résumé.** À l'issue de l'année 2026, la politique étrangère et de défense de la République française se trouve traversée par une contradiction structurelle d'une rare acuité : l'affirmation doctrinale d'une puissance nucléaire et expéditionnaire autonome coïncide avec un rétrécissement brutal de l'assise macroéconomique et budgétaire de l'État. Croisant les textes doctrinaux primaires, les évaluations des agences de notation et des instituts européens de politique économique, ainsi que le suivi empirique des marchés de l'énergie et des programmes d'armement, cet article analyse quatre séquences interdépendantes : (1) le basculement vers la « dissuasion avancée » (_dissuasion avancée_), consacré le 2 mars 2026 à l'Île Longue ; (2) la dégradation conjoncturelle et la cristallisation budgétaire du débat présidentiel à la veille des scrutins des 18 avril et 2 mai 2027 ; (3) la propagation du conflit moyen-oriental et de l'entrave du détroit d'Ormuz aux prix européens du gaz, du gazole et du fret maritime ; et (4) la dissolution, à l'été 2026, des plateformes communes du SCAF (NGF) et du MGCS. La formalisation récursive de la dynamique de la dette sur l'horizon 2027–2029 démontre que seul un retour à l'excédent primaire associé à une normalisation énergétique permet d'infléchir le ratio d'endettement brut sous 120 % du PIB (118,0 % en 2029), tandis qu'un choc prolongé ou une paralysie institutionnelle le hisse dans une fourchette comprise entre 127,6 % et 132,5 % du PIB, exposant la programmation militaire à un effet d'éviction inédit. L'article conclut à la mutation du couple franco-allemand : au mythe des systèmes lourds co-développés succède une interopérabilité modulaire centrée sur les réseaux, la frappe dans la profondeur et la concertation stratégique.
-
-**Mots-clés :** autonomie stratégique, dissuasion avancée, Île Longue, puissance d'équilibre, détroit d'Ormuz, choc énergétique de 2026, soutenabilité budgétaire, dynamique de la dette publique, SCAF, MGCS, relation franco-allemande.
 
 ---
 

@@ -1,25 +1,25 @@
 ---
-title: "Adaptation Under Binding Constraints: Russia's Foreign Policy, Macroeconomic Model, and Medium-Term Outlook at the Turn of 2026–2027"
+title: "Адаптация под жёсткими ограничениями: внешнеполитический курс, макроэкономическая модель и среднесрочные перспективы России на рубеже 2026–2027 годов"
 date: "24-12-2026"
-language: "en"
+language: ["ru", "en abstract"]
 ---
 
-by Vivien Yor
+Вивьен Йор
 
 ORCID: 0009-0009-7030-8151
 
+
+**Аннотация.** В статье исследуется структурная трансформация внешнеполитического и макроэкономического положения Российской Федерации к декабрю 2026 года — в точке перехода от модели вынужденного бюджетно-кредитного перегрева к режиму длительной адаптации при дорогом капитале, санкционных дисконтах и сжатии нефтегазовой ренты. В отличие от западноевропейского восприятия 2026 года, в котором доминировали энергетический шок перекрытия Ормузского пролива и распад флагманских франко-германских оборонных платформ, взгляд из Москвы фиксирует иную иерархию ограничений: вязкий трёхсторонний переговорный торг вокруг украинского урегулирования, институционализацию азиатских и евразийских торговых коридоров, физическую уязвимость топливно-энергетической инфраструктуры, а также перестройку налогово-бюджетной конструкции государства в пользу ненефтегазовых доходов. Работа включает три содержательных блока: (1) внешнеполитическую и военно-стратегическую конфигурацию (переговоры в Абу-Даби и Женеве, координация с Пекином и Тегераном, реакция на французскую доктрину «передового сдерживания»); (2) макроэкономический и фискальный контур (охлаждение выпуска, инфляционная инерция, политика Банка России при ключевой ставке 14,00% годовых и сокращение нефтегазовых доходов до 2,8% ВВП); (3) формализованную сценарную матрицу на 2027–2029 годы, связывающую траекторию ключевой ставки, экспортный нетбэк и ненефтегазовый баланс федерального бюджета.
+
+**Ключевые слова:** Россия, внешняя политика 2026 года, переговоры в Абу-Даби и Женеве, передовое сдерживание, денежно-кредитная политика, Банк России, нефтегазовые доходы, налоговая адаптация, сценарное прогнозирование.
+
+---
 
 # Adaptation Under Binding Constraints: Russia's Foreign Policy, Macroeconomic Model, and Medium-Term Outlook at the Turn of 2026–2027
 
 **Abstract.** This article examines the structural transformation of the Russian Federation's foreign-policy and macroeconomic position as of December 2026, marking a transition from post-overheating adjustment to prolonged equilibrium under expensive capital, sanctions discounts, and shrinking hydrocarbon rents. In contrast to Western European debates dominated by the Strait of Hormuz energy shock and the breakup of joint Franco-German heavy defense platforms, a view from Moscow highlights a distinct hierarchy of constraints: protracted trilateral bargaining over Ukraine, pragmatic institutionalization of Asian and Eurasian trade corridors, physical vulnerability of domestic refining and fuel infrastructure, and a fiscal pivot toward non-oil-and-gas revenues. The study proceeds in three parts: (1) foreign-policy and strategic positioning, covering the Abu Dhabi and Geneva talks, coordination with Beijing and Tehran, and Russia's reading of France's "forward deterrence" (_dissuasion avancée_) doctrine; (2) macroeconomic and fiscal dynamics, anchored in 0.7% real GDP growth, 2.2% unemployment, 7.8% annual inflation, the Bank of Russia's 14.00% policy rate, and the decline of oil-and-gas budget revenues to 2.8% of GDP; and (3) a formalized 2027–2029 scenario matrix linking the policy rate, export netbacks, and federal budget balance. It concludes that oil-and-gas revenues remain within 1.9–2.7% of GDP across all four scenarios by 2029, cementing an irreversible shift toward domestic taxation and productivity constraints.
 
 **Keywords:** Russia, 2026 foreign policy, Abu Dhabi and Geneva talks, forward deterrence, monetary policy, Bank of Russia, oil-and-gas revenues, tax adaptation, scenario forecasting.
-
-# Адаптация под жёсткими ограничениями: внешнеполитический курс, макроэкономическая модель и среднесрочные перспективы России на рубеже 2026–2027 годов
-
-**Аннотация.** В статье исследуется структурная трансформация внешнеполитического и макроэкономического положения Российской Федерации к декабрю 2026 года — в точке перехода от модели вынужденного бюджетно-кредитного перегрева к режиму длительной адаптации при дорогом капитале, санкционных дисконтах и сжатии нефтегазовой ренты. В отличие от западноевропейского восприятия 2026 года, в котором доминировали энергетический шок перекрытия Ормузского пролива и распад флагманских франко-германских оборонных платформ, взгляд из Москвы фиксирует иную иерархию ограничений: вязкий трёхсторонний переговорный торг вокруг украинского урегулирования, институционализацию азиатских и евразийских торговых коридоров, физическую уязвимость топливно-энергетической инфраструктуры, а также перестройку налогово-бюджетной конструкции государства в пользу ненефтегазовых доходов. Работа включает три содержательных блока: (1) внешнеполитическую и военно-стратегическую конфигурацию (переговоры в Абу-Даби и Женеве, координация с Пекином и Тегераном, реакция на французскую доктрину «передового сдерживания»); (2) макроэкономический и фискальный контур (охлаждение выпуска, инфляционная инерция, политика Банка России при ключевой ставке 14,00% годовых и сокращение нефтегазовых доходов до 2,8% ВВП); (3) формализованную сценарную матрицу на 2027–2029 годы, связывающую траекторию ключевой ставки, экспортный нетбэк и ненефтегазовый баланс федерального бюджета.
-
-**Ключевые слова:** Россия, внешняя политика 2026 года, переговоры в Абу-Даби и Женеве, передовое сдерживание, денежно-кредитная политика, Банк России, нефтегазовые доходы, налоговая адаптация, сценарное прогнозирование.
 
 ---
 
