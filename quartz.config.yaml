@@ -213,7 +213,7 @@ plugins:
         "Vivien Books": "https://vivienyor.github.io/vivien-books/"
         "ORCID: 0009-0009-7030-8151": "https://orcid.org/0009-0009-7030-8151"
         "Zenodo Archive": "https://zenodo.org/communities/vivien-yor-analytics/"
-        "© 2026 Vivien Yor • All Rights Reserved (CC BY 4.0)": "https://creativecommons.org"
+        "© 2026 Vivien Yor • Licensed under CC BY 4.0": "https://creativecommons.org"
     layout:
       position: footer
       priority: 50
