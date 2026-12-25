@@ -1,8 +1,14 @@
 ---
 title: "L'autonomie stratégique sous contrainte budgétaire : la France, l'architecture européenne de sécurité et le choc énergétique de 2026"
-date: "23-12-2026"
+series: "Autonomy Without a Guarantor (v.3)"
+code: "A1"
+author: "Vivien Yor"
+orcid: "0009-0009-7030-8151"
+version: "v.3"
+date: "24-12-2026"
 language: ["fr", "en abstract"]
----
+```
+
 
 Vivien Yor
 
@@ -152,8 +158,7 @@ Quatre trajectoires contrastées croisent l'évolution des marchés de l'énergi
 |**S3. Double choc** — crise durable dans le Golfe × refus d'ajustement|115–130 $ / 60–72 €|−6,7 / −8,7|5,2|121,4 / 132,5|
 |**S4. Dérive stagflationniste** — plateau énergétique élevé × blocage parlementaire|100–110 $ / 50–58 €|−6,0 / −6,5|4,5|120,6 / 127,6|
 
-_Note méthodologique : simulation récursive de l'auteur ; les écarts résiduels de 0,1 à 0,2 point par rapport aux projections publiées par S&P dans le scénario S1 résultent de la discrétisation annuelle des paramètres \(r_{t}\) (2,65 % → 3,15 %), \(g_{t}\) (2,5 % → 2,7 %) et \(pb_{t}\) (−2,2 % → −0,5 %)._
-
+_Note méthodologique : simulation récursive de l'auteur calée sur le passeport méthodologique `M0` (`v.3`, coupe du 24 décembre 2026 ; convention quasi-budgétaire incluse dans $pb_{t}$ en coût attendu, dénominateur $(1 + g_{t})$ maintenu pour le contour français). Les écarts résiduels de 0,1 à 0,2 point par rapport aux projections publiées par S&P dans le scénario S1 résultent de la discrétisation annuelle des paramètres $r_{t}$ (2,65 % → 3,15 %), $g_{t}$ (2,5 % → 2,7 %) et $pb_{t}$ (−2,2 % → −0,5 %)._
 ### 5A.3. Enseignements pour la soutenabilité de l'effort de défense
 
 1. **Exigence du point de retournement.** Seul le scénario **S2** imprime une inflexion baissière à \(d_{t}\) d'ici 2029 (118,0 % du PIB), au prix d'un retour du solde primaire en territoire positif (+0,7 % du PIB en 2029), d'un taux apparent contenu à 2,6 % et d'une croissance nominale rétablie à 3,0 %. Dans le scénario central **S1**, un redressement primaire déjà substantiel de 2,3 points de PIB en trois ans se trouve intégralement absorbé par la progression de la charge d'intérêts (de 2,7 % à 3,8 % du PIB).
@@ -188,3 +193,5 @@ L'effacement des plateformes communes NGF et MGCS à l'été 2026 ne traduit pas
 15. Oxford Institute for Energy Studies (OIES). _The Iran War and Disruption to LNG Supply from the Persian Gulf_. 2026.
 16. Florence School of Regulation (EUI). _How the war with Iran is reshaping Europe's gas security_. 8 mai 2026.
 17. European Council on Foreign Relations (ECFR). _Chilled ambitions: How the Iran war is foiling Europe's LNG plans_. 29 avril 2026.
+18. Vivien Yor. _Методика: формализованная модель бюджетно-долговой траектории в режиме жёстких ограничений / Methodology: Formalized Model of the Fiscal-Debt Trajectory Under Binding Constraints_ (passeport `M0`, `v.3`). 2026. https://doi.org/10.5281/zenodo.25626488
+
