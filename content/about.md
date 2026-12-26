@@ -8,6 +8,8 @@ title: About Vivien Yor
 
 **Vivien Yor** works independently on global macroeconomics, international politics, and sovereign tech stacks. **PALIMPSEST** collects her chronological notes across four languages (`EN`, `RU`, `FR`, `ES`).
 
+<img src="../assets/vivien-yor.jpg" alt="Vivien Yor" style="max-width: 320px; border-radius: 6px; border: 1px solid var(--gray); margin: 1rem 0;" />
+
 ### Core Research Framework
 
 * **Technological Westphalia:** tracks how cross-border cloud platforms and separate legal zones reshape state authority.

@@ -9,7 +9,6 @@ date: "24-12-2026"
 languages: ["en"]
 ---
 
-# The Discount as the Price of Policy
 
 **Series Author:** Vivien Yor (ORCID: 0009-0009-7030-8151)  
 **Status:** Release A4 (`v.3`, external contour of the series "Autonomy Without a Guarantor," data cutoff: December 24, 2026)
