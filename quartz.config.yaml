@@ -2,8 +2,8 @@
 configuration:
   pageTitle: PALIMPSEST
   pageTitleSuffix: " • Vivien Yor"
-  enableSPA: true
-  enablePopovers: true
+  enableSPA: false
+  enablePopovers: false
   analytics:
     provider: plausible
   locale: en-US
