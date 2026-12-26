@@ -19,10 +19,13 @@ title: About Vivien Yor
 
 ### Monograph Cycle (Zenodo)
 
-* *Technorealism* (`EN`, `10.5281/zenodo.24249789`)
-* *Algorithmic Westphalia* (`RU`, `10.5281/zenodo.24390901`)
-* *Cyber-Baroque* (`FR`, `10.5281/zenodo.24918262`)
-* *VSCI Architecture* (`EN`, `10.5281/zenodo.24992318`)
+Technorealism: Models of Sovereignty in the Age of the Matrix (Published | EN • DOI: 10.5281/zenodo.24249789) — Foundational political-economic and thermodynamic framework dismantling the illusions of a weightless digital market and establishing the mandate for Full-Stack Autarky.
+
+Westphalia in the Age of Algorithms (Published | RU, Abstract: EN • DOI: 10.5281/zenodo.24390901) — Codifying the New Technological Westphalia, Lithographic Parity, and the five-layer computational stack: "Whose infrastructure, backend, and hardware—their code."
+
+The Cyber-Baroque: Interface Facade and Algorithmic System (Published | FR, Abstract: EN • DOI: 10.5281/zenodo.24918262) — Interdisciplinary critique of late digital capitalism, exposing how hedonistic UI/UX facades mask algorithmic black-box closure and neo-absolutist control.
+
+Vivien's Sovereignty Complexity Index (VSCI): A Quantified Architecture of the New Technological Westphalia (Published | EN • DOI: 10.5281/zenodo.24992318) — Cybernetic paradigm and mathematical apparatus aggregating algorithmic, material-resource, topological, and institutional domains into a measurable sovereignty metric.
 
 ### Academic Identity & Repositories
 
