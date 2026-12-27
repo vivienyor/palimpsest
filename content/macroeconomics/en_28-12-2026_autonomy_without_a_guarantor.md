@@ -16,14 +16,14 @@ Every piece in this nine-part corpus shares one cutoff date and builds on the me
 ## Corpus Index (`v.3`)
 
 1. **M0** — Fiscal-Debt Model (`ru`, `en`), Zenodo ([v.3 deposit]([https://doi.org](https://doi.org/10.5281/zenodo.25626488)) / [v.3.2 deposit](https://doi.org/10.5281/zenodo.25679827).
-2. **A1** — Strategic Autonomy (`fr`), [France case]([https://github.io](https://vivienyor.github.io/palimpsest/geopolitics/fr_23-12-2026_strategic-autonomy-under-fiscal-pressure)).
-3. **A2** — Binding Constraints (`ru`), [Russia case]([https://github.io](https://vivienyor.github.io/palimpsest/geopolitics/ru_24-12-2026_russia-adaptation_under_binding_constraints)).
-4. **A3** — Debt vs. Rate (`en`), [Bridge release]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_debt-versus-the-policy-rate)).
-5. **A4** — Policy Discount (`en`), [External contour]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_the-discount-as-the-price-of-policy)).
-6. **A5** — Core Synthesis (`en`), [Two adaptations]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_autonomy-without-a-guarantor)).
-7. **B1** — Southern Cone (`es`), [Resource regimes]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/es_27-12-2026_soberan%C3%ADa-de-recursos)).
-8. **B2** — Washington & Beijing (`en`), [Bipolar containment]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/en_28-12-2026_washington-and-beijing-at-year)).
-9. **B3** — Five-Pole Pentagram (`en`), [Global synthesis]([https://github.io](https://vivienyor.github.io/palimpsest/macroeconomics/en_28-12-2026_the-pentagram-of-a--polycentric-world)).
+2. **A1** — Strategic Autonomy (`fr`), [France case](https://vivienyor.github.io/palimpsest/geopolitics/fr_23-12-2026_strategic-autonomy-under-fiscal-pressure).
+3. **A2** — Binding Constraints (`ru`), [Russia case](https://vivienyor.github.io/palimpsest/geopolitics/ru_24-12-2026_russia-adaptation_under_binding_constraints).
+4. **A3** — Debt vs. Rate (`en`), [Bridge release](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_debt-versus-the-policy-rate).
+5. **A4** — Policy Discount (`en`), [External contour](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_the-discount-as-the-price-of-policy).
+6. **A5** — Core Synthesis (`en`), [Two adaptations](https://vivienyor.github.io/palimpsest/macroeconomics/en_26-12-2026_autonomy-without-a-guarantor).
+7. **B1** — Southern Cone (`es`), [Resource regimes](https://vivienyor.github.io/palimpsest/macroeconomics/es_27-12-2026_soberan%C3%ADa-de-recursos).
+8. **B2** — Washington & Beijing (`en`), [Bipolar containment](https://vivienyor.github.io/palimpsest/macroeconomics/en_28-12-2026_washington-and-beijing-at-year).
+9. **B3** — Five-Pole Pentagram (`en`), [Global synthesis](https://vivienyor.github.io/palimpsest/macroeconomics/en_28-12-2026_the-pentagram-of-a--polycentric-world).
 
 ## Frozen Rules (`v.3`)
 
